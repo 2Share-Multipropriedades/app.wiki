@@ -50,3 +50,11 @@ More Examples:
 
 1. Fazer merge da feature/nome-da-feature com a master no repositório que foi forkado
 1. Abrir PR da branch master do fork para a branch master do repositório raiz
+
+## Versionamento do projeto 
+- MAJOR versão quando você muda incompatibilidade mudanças na API
+- MINOR versão quando você adiciona funcionalidade de uma maneira compatível com versões anteriores
+- PATCH versão ao fazer correções de erros compatíveis com versões anteriores
+Rótulos adicionais para pré-lançamento e compilação de metadados estão disponíveis como extensões para o MAJOR.MINOR.PATCH formato.
+
+
