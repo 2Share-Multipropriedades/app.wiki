@@ -45,3 +45,8 @@ More Examples:
 
 1. Realizar o push para o repositório
 `git push -u origin feature/nome-da-feature`
+
+## Finalizar uma branch
+
+1. Fazer merge da feature/nome-da-feature com a master no repositório que foi forkado
+1. Abrir PR da branch master do fork para a branch master do repositório raiz
